@@ -1,0 +1,7 @@
+{
+  "name": "Délice Holding - E-commerce",
+  "description": "Tunisia’s #1 dairy brand e-commerce platform. High-converting D2C experience for milk, yogurt, cheese, and juices.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

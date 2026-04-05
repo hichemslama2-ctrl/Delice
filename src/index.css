@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-delice-green: #00A651;
+  --color-delice-beige: #FDF8F1;
+  --color-delice-dark: #1A1A1A;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-delice-beige text-delice-dark font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-delice-green text-white px-6 py-3 rounded-full font-semibold transition-all hover:bg-delice-green/90 hover:scale-105 active:scale-95 disabled:opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-delice-green border-2 border-delice-green px-6 py-3 rounded-full font-semibold transition-all hover:bg-delice-green hover:text-white active:scale-95;
+  }
+}
